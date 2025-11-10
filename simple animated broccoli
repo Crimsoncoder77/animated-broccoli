@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html.
+<head>
+  <Title>Animated Broccoli</Title>
+  <style>
+    body {
+          Display: flex; justify-content: center; align-itmes: Center;
+          height: 100vh; background: #d4f5d0; font-size: 80px;
+        }
+        .broccoli {
+          animation: bounce 1s infinite alternate;
+          cursor: pointer;
+        }
+        @keyframes bounce {
+          From { transform: translateY(0);  }
+            to { transform: translateY(-50px); }
+        }
+  </style>
+</head>
+<body>
+  <div class="broccoli"> 🥦 </div>
+</body>
+</html>
